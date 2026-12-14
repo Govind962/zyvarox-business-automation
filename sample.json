@@ -1,0 +1,150 @@
+{
+  "source": "Synthetic training data. All times UTC. No live submissions.",
+  "as_of": "2026-11-05T12:00:00Z",
+  "events": [
+    {
+      "form": "quote",
+      "id": "Q01",
+      "reference": "REF-A",
+      "received": "2026-11-02T08:00:00Z",
+      "first_reply": "2026-11-02T14:00:00Z",
+      "state": "verified",
+      "category": "Warehouse"
+    },
+    {
+      "form": "careers",
+      "id": "A01",
+      "reference": "REF-A",
+      "received": "2026-11-02T13:00:00Z",
+      "first_reply": null,
+      "state": "verified",
+      "category": "Supervision"
+    },
+    {
+      "form": "quote",
+      "id": "Q02",
+      "reference": "REF-B",
+      "received": "2026-11-03T06:00:00Z",
+      "first_reply": null,
+      "state": "verified",
+      "category": "Industrial"
+    },
+    {
+      "form": "quote",
+      "id": "Q03",
+      "reference": "REF-C",
+      "received": "2026-11-03T10:00:00Z",
+      "first_reply": "2026-11-04T16:00:00Z",
+      "state": "verified",
+      "category": "Office"
+    },
+    {
+      "form": "quote",
+      "id": "Q04",
+      "reference": "REF-D",
+      "received": "2026-11-03T12:00:00Z",
+      "first_reply": null,
+      "state": "spam",
+      "category": "Event"
+    },
+    {
+      "form": "quote",
+      "id": "Q05",
+      "reference": "REF-E",
+      "received": "2026-11-03T17:00:00Z",
+      "first_reply": null,
+      "state": "verified",
+      "category": "Warehouse"
+    },
+    {
+      "form": "quote",
+      "id": "Q06",
+      "reference": "",
+      "received": "2026-11-04T00:00:00Z",
+      "first_reply": "2026-11-05T00:00:00Z",
+      "state": "verified",
+      "category": "Office"
+    },
+    {
+      "form": "careers",
+      "id": "A02",
+      "reference": "JOB-B",
+      "received": "2026-11-04T03:00:00Z",
+      "first_reply": null,
+      "state": "verified",
+      "category": "Operations"
+    },
+    {
+      "form": "quote",
+      "id": "Q07",
+      "reference": "REF-G",
+      "received": "2026-11-04T12:00:00Z",
+      "first_reply": null,
+      "state": "verified",
+      "category": "Event"
+    },
+    {
+      "form": "careers",
+      "id": "A03",
+      "reference": "JOB-C",
+      "received": "2026-11-04T18:00:00Z",
+      "first_reply": null,
+      "state": "spam",
+      "category": "Training"
+    },
+    {
+      "form": "quote",
+      "id": "Q08",
+      "reference": "",
+      "received": "2026-11-04T20:00:00Z",
+      "first_reply": null,
+      "state": "verified",
+      "category": "Office"
+    },
+    {
+      "form": "quote",
+      "id": "Q09",
+      "reference": "REF-I",
+      "received": "2026-11-04T23:00:00Z",
+      "first_reply": "2026-11-05T01:00:00Z",
+      "state": "verified",
+      "category": "Industrial"
+    },
+    {
+      "form": "quote",
+      "id": "Q10",
+      "reference": "REF-J",
+      "received": "2026-11-05T08:00:00Z",
+      "first_reply": null,
+      "state": "verified",
+      "category": "Warehouse"
+    },
+    {
+      "form": "quote",
+      "id": "Q02",
+      "reference": "REF-B",
+      "received": "2026-11-03T06:00:00Z",
+      "first_reply": null,
+      "state": "verified",
+      "category": "Industrial"
+    },
+    {
+      "form": "quote",
+      "id": "Q11",
+      "reference": "REF-E",
+      "received": "2026-11-03T17:00:00Z",
+      "first_reply": null,
+      "state": "verified",
+      "category": "Warehouse"
+    },
+    {
+      "form": "careers",
+      "id": "A01",
+      "reference": "REF-A",
+      "received": "2026-11-02T13:00:00Z",
+      "first_reply": null,
+      "state": "verified",
+      "category": "Supervision"
+    }
+  ]
+}

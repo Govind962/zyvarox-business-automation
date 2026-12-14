@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="378" viewBox="0 0 1024 378" role="img" aria-labelledby="title desc">
+<title id="title">ZYVAROX synthetic quote follow-up report</title>
+<desc id="desc">3 of 9 eligible quotes have waited at least 24 hours for a first reply. All records are fictional.</desc>
+<rect width="1024" height="378" rx="16" fill="#101f2c"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="36" y="41" font-size="15" fill="#efb889" font-weight="bold" text-anchor="start">ZYVAROX   /   SYNTHETIC DEMO</text>
+<text x="987" y="41" font-size="16" fill="#b1c6d5" font-weight="normal" text-anchor="end">05 Nov 2026, 12:00 UTC</text>
+<text x="36" y="92" font-size="33" fill="#fafafa" font-weight="bold" text-anchor="start">Which quotes need a first reply?</text>
+<rect x="36" y="117" width="952" height="1" rx="4" fill="#395061"/>
+<text x="36" y="158" font-size="14" fill="#b1c6d5" font-weight="bold" text-anchor="start">ELIGIBLE QUOTES</text>
+<text x="36" y="216" font-size="48" fill="#fafafa" font-weight="bold" text-anchor="start">9</text>
+<text x="36" y="253" font-size="17" fill="#b1c6d5" font-weight="normal" text-anchor="start">Replied within 24h</text>
+<text x="290" y="253" font-size="18" fill="#b1c6d5" font-weight="bold" text-anchor="end">3</text>
+<text x="36" y="282" font-size="17" fill="#b1c6d5" font-weight="normal" text-anchor="start">Replied late</text>
+<text x="290" y="282" font-size="18" fill="#b1c6d5" font-weight="bold" text-anchor="end">1</text>
+<text x="36" y="311" font-size="17" fill="#b1c6d5" font-weight="normal" text-anchor="start">Open under 24h</text>
+<text x="290" y="311" font-size="18" fill="#b1c6d5" font-weight="bold" text-anchor="end">2</text>
+<text x="36" y="340" font-size="17" fill="#efb889" font-weight="normal" text-anchor="start">Due for follow-up</text>
+<text x="290" y="340" font-size="18" fill="#efb889" font-weight="bold" text-anchor="end">3</text>
+<rect x="327" y="142" width="1" height="204" rx="4" fill="#395061"/>
+<text x="366" y="158" font-size="14" fill="#b1c6d5" font-weight="bold" text-anchor="start">OPEN FOR 24 HOURS OR MORE</text>
+<text x="988" y="158" font-size="14" fill="#b1c6d5" font-weight="bold" text-anchor="end">HOURS</text>
+<text x="366" y="205" font-size="17" fill="#fafafa" font-weight="bold" text-anchor="start">Q02</text>
+<text x="426" y="205" font-size="17" fill="#f8f9fa" font-weight="normal" text-anchor="start">Industrial</text>
+<rect x="566" y="192" width="350" height="12" rx="4" fill="#2b4254"/>
+<rect x="566" y="192" width="350" height="12" rx="4" fill="#efb889"/>
+<text x="988" y="205" font-size="18" fill="#efb889" font-weight="bold" text-anchor="end">54</text>
+<text x="366" y="251" font-size="17" fill="#fafafa" font-weight="bold" text-anchor="start">Q05</text>
+<text x="426" y="251" font-size="17" fill="#f8f9fa" font-weight="normal" text-anchor="start">Warehouse</text>
+<rect x="566" y="238" width="350" height="12" rx="4" fill="#2b4254"/>
+<rect x="566" y="238" width="279" height="12" rx="4" fill="#efb889"/>
+<text x="988" y="251" font-size="18" fill="#efb889" font-weight="bold" text-anchor="end">43</text>
+<text x="366" y="297" font-size="17" fill="#fafafa" font-weight="bold" text-anchor="start">Q07</text>
+<text x="426" y="297" font-size="17" fill="#f8f9fa" font-weight="normal" text-anchor="start">Event</text>
+<rect x="566" y="284" width="350" height="12" rx="4" fill="#2b4254"/>
+<rect x="566" y="284" width="156" height="12" rx="4" fill="#efb889"/>
+<text x="988" y="297" font-size="18" fill="#efb889" font-weight="bold" text-anchor="end">24</text>
+<text x="366" y="340" font-size="15" fill="#b1c6d5" font-weight="normal" text-anchor="start">Job applications excluded: 3     Quotes awaiting review: 1</text>
+</g>
+</svg>
